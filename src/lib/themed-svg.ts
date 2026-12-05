@@ -1,4 +1,4 @@
-import { upgradeThemedSvgImages } from "@dev-centr/themed-svg/runtime";
+import { upgradeThemedSvgImages } from "@devcentr/themed-svg/runtime";
 
 /** Progressively replace adaptive AsciiDoc images with sanitized host SVGs. */
 export function bootThemedSvg(root: ParentNode = document) {
