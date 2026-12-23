@@ -1,0 +1,17 @@
+= 2026-12-22
+
+== Content-addressing security literature
+
+Published the threat-model essay, release announcement, roadmap update, and
+diagram media covering `connectome-fs` content-addressing security policies:
+
+* Added blog essay `content/blog/content-hashes-are-not-secret-filenames.adoc`
+  separating quantum/AI preimage myths from real metadata/ACL decoupling leaks
+  and mapping them to `domain-keyed-cas`, `opaque-namespace`, `encrypted-cas`,
+  and `public-raw-cas`.
+* Added news post `content/news/2026-12-22-content-addressing-security.adoc`.
+* Cross-linked `content/blog/paths-are-labels-not-identity.adoc` and updated
+  `content/roadmap.adoc`.
+* Added `public/media/secret-boundary-routing.svg` and `.host.svg` copied from
+  the canonical Mermaid diagram in `connectome-fs/connectome-fs`.
+* Regenerated content catalogs, feeds, and `sitemap.xml`.

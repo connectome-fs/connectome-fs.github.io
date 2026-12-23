@@ -6,6 +6,7 @@ Where the substrate is going. Dates are intent, not contracts.
 == Now (foundation)
 
 * [x] GUID nodes, multi-names, associations, sharded search (v0 CLI)
+* [x] Content-addressing security policies (per-ACL keyed BLAKE3 CAS, secret opaque namespace, write-hit collision checks)
 * [x] Editions / VCS-collapse design docs
 * [x] Semantic change units essay
 * [x] Pathogenesis and composition essay (userspace sidecar sketch)
@@ -14,6 +15,7 @@ Where the substrate is going. Dates are intent, not contracts.
 == Next
 
 * [ ] Stable C ABI + first language wrapper (D)
+* [ ] OS keyring / encrypted-blob envelope adapters for `DomainKey` and `EncryptedCas`
 * [ ] Userspace projection: hierarchical views without stealing names
 * [ ] Edition context API sketch (process-scoped bindings)
 * [ ] File-manager demo: connectome-aware listing / dual citizenship

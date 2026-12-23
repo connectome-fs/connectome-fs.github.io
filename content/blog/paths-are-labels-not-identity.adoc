@@ -37,3 +37,5 @@ image::/media/labels-versus-wires.svg["A human-readable path label points to sta
 * link:https://hci-nerdz.github.io/docs/hci-nerdz/navigating-by-content.html[HCI Nerdz docs — Labels versus wires]
 * link:https://connectome-fs.github.io/docs/[connectome-fs docs hub] — open *Labels versus wires*
 * link:https://hci-nerdz.github.io/demos/navigating-by-content/[Symptom demo]
+* link:/blog/content-hashes-are-not-secret-filenames/[Content hashes are not secret filenames] — raw content hashes are for public/shareable content; private and secret files use per-ACL keyed or opaque addressing
+* link:https://connectome-fs.github.io/docs/connectome-fs/explanation/content-addressing-security/[Content-addressing security] — threat model and policy routing in `connectome-core`

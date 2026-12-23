@@ -1,5 +1,16 @@
 = Changelog
 
+== 2026-12-22
+
+=== Content-addressing security literature
+
+Details: link:changelog-details/2026-12-22 - content-addressing security literature.adoc[2026-12-22 - content-addressing security literature]
+
+* Published blog essay *Content hashes are not secret filenames* with adaptive themed SVG routing diagram
+* Added release news post announcing `connectome-core` content-addressing security policies
+* Cross-linked *Paths are labels, not identity* and updated the roadmap
+* Regenerated generated catalogs, RSS/Atom feeds, and `sitemap.xml`
+
 == 2026-09-10 — Fix host sitemap paths
 
 Details: link:changelog-details/2026-09-10 - fix host sitemap paths.adoc[2026-09-10 - fix host sitemap paths]

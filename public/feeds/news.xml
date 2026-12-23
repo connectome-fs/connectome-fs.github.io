@@ -5,6 +5,13 @@
     <link>https://connectome-fs.github.io/news</link>
     <description>Project news for the connectome-fs substrate</description>
     <item>
+      <title>Content-addressing security policies land in connectome-core</title>
+      <link>https://connectome-fs.github.io/news/2026-12-22-content-addressing-security</link>
+      <guid isPermaLink="true">https://connectome-fs.github.io/news/2026-12-22-content-addressing-security</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Private nodes now default to per-ACL keyed BLAKE3/HMAC-SHA256 CAS, secrets default to opaque salted namespaces, and raw unkeyed hashes are blocked for secret nodes.</description>
+    </item>
+    <item>
       <title>Features are not files</title>
       <link>https://connectome-fs.github.io/news/2026-08-09-semantic-change-units</link>
       <guid isPermaLink="true">https://connectome-fs.github.io/news/2026-08-09-semantic-change-units</guid>

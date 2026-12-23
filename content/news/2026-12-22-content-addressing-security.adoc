@@ -1,0 +1,21 @@
+= Content-addressing security policies land in connectome-core
+:description: Private nodes now default to per-ACL keyed BLAKE3/HMAC-SHA256 CAS, secrets default to opaque salted namespaces, and raw unkeyed hashes are blocked for secret nodes.
+:revdate: 2026-12-22
+:keywords: news, security, content-addressing, blake3, cli
+
+`connectome-fs` now enforces explicit content-addressing policies driven by
+node `Sensitivity` (`standard`, `secret`, `public`) and `security_domain`:
+
+* `domain-keyed-cas` scopes deduplication to one ACL domain using a
+  caller-supplied, zeroized `DomainKey` (never stored in SQLite or passed on
+  CLI `argv`).
+* `opaque-namespace` gives `secret` nodes random CSPRNG handles with zero
+  deduplication and per-object salted integrity verification, while rejecting
+  `public-raw-cas`.
+* `encrypted-cas` requires type-enforced ciphertext payloads.
+* `VerifyBytesOnMatch` checks full bytes only on CAS write hits—no prefix cache
+  and zero overhead on normal reads.
+
+Read the essay link:/blog/content-hashes-are-not-secret-filenames/[Content hashes are not secret filenames]
+and the full docs at
+link:https://connectome-fs.github.io/docs/connectome-fs/explanation/content-addressing-security/[Content-addressing security].
